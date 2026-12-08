@@ -1,0 +1,5 @@
+﻿[mod]
+publishedFileId=0
+Title=LanhouseBridge
+Description=Bridge between XCOM 2 WOTC (LWOTC) and an external agent over local HTTP: exports tactical state and executes commands (abilities, moves, end turn, popups).
+RequiresXPACK=true
